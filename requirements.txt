@@ -1,0 +1,7 @@
+# Python version: 3.7+
+# No external dependencies required
+# SQLite is built-in with Python
+
+# Optional dependencies for future enhancements:
+# pandas==2.0.0
+# matplotlib==3.7.0
